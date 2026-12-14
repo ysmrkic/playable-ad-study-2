@@ -589,55 +589,30 @@
           </div>
         </div>
 
-        <!-- Q2：知覚されたコントロール（操作感・3項目）※プレ調査と完全一致 -->
+        <!-- Q2：先ほどの広告および紹介されたゲームについて（10項目を1ブロックに統合・交互に混合配置） -->
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
           <div class="border-b border-slate-100 pb-2.5">
             <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q2</span>
-            <h3 class="text-sm font-bold text-slate-900 mt-0.5">知覚されたコントロール（操作感）</h3>
-            <p class="text-[11px] text-slate-500 mt-0.5">それぞれの文章について、どの程度当てはまりますか。（1：全くそう思わない 〜 7：非常にそう思う）</p>
+            <h3 class="text-sm font-bold text-slate-900 mt-0.5">先ほどの広告および紹介されたゲームについて</h3>
+            <p class="text-[11px] text-slate-500 mt-0.5">以下のそれぞれの文章について、どの程度当てはまりますか。（1：全くそう思わない 〜 7：非常にそう思う）</p>
           </div>
-          <div id="sec-ctrl" class="space-y-4"></div>
+          <div id="sec-post-mixed" class="space-y-4"></div>
         </div>
 
-        <!-- Q3：楽しさ（知覚された娯楽性・3項目）※プレ調査と完全一致 -->
+        <!-- Q3：先ほどの広告全体の印象（SD法・3項目） -->
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
           <div class="border-b border-slate-100 pb-2.5">
             <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q3</span>
-            <h3 class="text-sm font-bold text-slate-900 mt-0.5">楽しさ（知覚された娯楽性）</h3>
-            <p class="text-[11px] text-slate-500 mt-0.5">それぞれの文章について、どの程度当てはまりますか。（1：全くそう思わない 〜 7：非常にそう思う）</p>
-          </div>
-          <div id="sec-enjoy" class="space-y-4"></div>
-        </div>
-
-        <!-- アテンションチェック（回答の正確さ確認） -->
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
-          <div id="sec-attn" class="space-y-4"></div>
-        </div>
-
-        <!-- Q4：広告態度（SD法・3項目）※プレ調査と完全一致 -->
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
-          <div class="border-b border-slate-100 pb-2.5">
-            <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q4</span>
-            <h3 class="text-sm font-bold text-slate-900 mt-0.5">広告態度</h3>
+            <h3 class="text-sm font-bold text-slate-900 mt-0.5">先ほどの広告全体の印象</h3>
             <p class="text-[11px] text-slate-500 mt-0.5">先ほどの広告に対する印象として、最も近い数字を選んでください。（1 〜 7 の7段階評価）</p>
           </div>
           <div id="sec-att" class="space-y-4"></div>
         </div>
 
-        <!-- Q5：ダウンロード意向（3項目）※プレ調査と完全一致 -->
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
-          <div class="border-b border-slate-100 pb-2.5">
-            <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q5</span>
-            <h3 class="text-sm font-bold text-slate-900 mt-0.5">ダウンロード意向</h3>
-            <p class="text-[11px] text-slate-500 mt-0.5">紹介されていたゲームアプリについて、どの程度当てはまりますか。（1：全くそう思わない 〜 7：非常にそう思う）</p>
-          </div>
-          <div id="sec-dl" class="space-y-4"></div>
-        </div>
-
-        <!-- Q6：ゲームの既知度 ※プレ調査と完全一致 -->
+        <!-- Q4：ゲームの既知度 -->
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
           <div data-field="familiarity" class="space-y-2.5">
-            <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q6</span>
+            <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q4</span>
             <p class="text-xs font-bold text-slate-900">
               今回広告に登場したゲームを、この調査の前に知っていましたか？ <span class="text-rose-500">*</span>
             </p>
@@ -658,9 +633,9 @@
           </div>
         </div>
 
-        <!-- Q7：自由記述（任意） -->
+        <!-- Q5：自由記述（任意） -->
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-2">
-          <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q7</span>
+          <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Q5</span>
           <label for="commentInput" class="block text-xs font-bold text-slate-800">
             先ほどの広告を見て（または操作して）感じたことがあれば、自由にご記入ください（任意）
           </label>
@@ -867,30 +842,24 @@
         { id: 'nft_a6', text: '店にいると、気づけば色々な商品に触れている' }
       ];
 
-      // 事後アンケート項目の定義（プレ調査と完全一致）
+      // 事後アンケート項目の定義（7段階リッカート尺度10項目は異なる概念を交互に混合配置）
       const SURVEY_CONFIG = {
-        ctrl: [
+        postMixed: [
           { id: 'ctrl_1', text: '広告の内容を自分の思い通りに操作できたと感じた' },
-          { id: 'ctrl_2', text: '自分のやり方で広告をコントロールできた' },
-          { id: 'ctrl_3', text: '広告の動きを自分で自由に操ることができた' }
-        ],
-        enjoy: [
           { id: 'enjoy_1', text: 'この広告は楽しかった' },
+          { id: 'dl_1', text: 'このゲームアプリをダウンロードしてみたいと思う' },
+          { id: 'ctrl_2', text: '自分のやり方で広告をコントロールできた' },
           { id: 'enjoy_2', text: 'この広告は面白かった' },
-          { id: 'enjoy_3', text: 'この広告を見ている（操作している）間、ワクワクした' }
-        ],
-        attn: [
-          { id: 'attn_check', text: '回答の正確さを確認するための質問です。この項目では「2」を選択してください。' }
+          { id: 'attn_check', text: '回答の正確さを確認するための質問です。この項目では「2」を選択してください。' },
+          { id: 'dl_2', text: 'このゲームを実際に遊んでみたいと思う' },
+          { id: 'ctrl_3', text: '広告の動きを自分で自由に操ることができた' },
+          { id: 'enjoy_3', text: 'この広告を見ている（操作している）間、ワクワクした' },
+          { id: 'dl_3', text: 'アプリストアでこのゲームの詳細を見てみたいと思う' }
         ],
         att: [
           { id: 'att_1', left: '嫌い', right: '好き' },
           { id: 'att_2', left: '悪い', right: '良い' },
           { id: 'att_3', left: 'ネガティブ', right: 'ポジティブ' }
-        ],
-        dl: [
-          { id: 'dl_1', text: 'このゲームアプリをダウンロードしてみたいと思う' },
-          { id: 'dl_2', text: 'このゲームを実際に遊んでみたいと思う' },
-          { id: 'dl_3', text: 'アプリストアでこのゲームの詳細を見てみたいと思う' }
         ]
       };
 
@@ -2062,15 +2031,12 @@
         els.surveyForm.reset();
         els.formErrorBox.classList.add('hidden');
 
-        buildLikertSection('sec-ctrl', SURVEY_CONFIG.ctrl, { isSD: false, storeObj: state.answers });
-        buildLikertSection('sec-enjoy', SURVEY_CONFIG.enjoy, { isSD: false, storeObj: state.answers });
-        buildLikertSection('sec-attn', SURVEY_CONFIG.attn, {
+        buildLikertSection('sec-post-mixed', SURVEY_CONFIG.postMixed, {
           isSD: false,
           storeObj: state.answers,
-          showNumber: false
+          showNumber: true
         });
         buildLikertSection('sec-att', SURVEY_CONFIG.att, { isSD: true, storeObj: state.answers });
-        buildLikertSection('sec-dl', SURVEY_CONFIG.dl, { isSD: false, storeObj: state.answers });
       }
 
       // 画面6（事後説明・最終送信確認）の初期化
@@ -2110,19 +2076,16 @@
         const manipCheck = document.querySelector('input[name="manip_check"]:checked')?.value || '';
         if (!manipCheck) missingFields.push('manip_check');
 
-        // Q2〜Q5＋アテンションチェック
+        // Q2（混合配置10項目）＋Q3（SD法3項目）
         const allLikertIds = [
-          ...SURVEY_CONFIG.ctrl.map(i => i.id),
-          ...SURVEY_CONFIG.enjoy.map(i => i.id),
-          ...SURVEY_CONFIG.attn.map(i => i.id),
-          ...SURVEY_CONFIG.att.map(i => i.id),
-          ...SURVEY_CONFIG.dl.map(i => i.id)
+          ...SURVEY_CONFIG.postMixed.map(i => i.id),
+          ...SURVEY_CONFIG.att.map(i => i.id)
         ];
         allLikertIds.forEach(id => {
           if (!state.answers[id]) missingFields.push(id);
         });
 
-        // Q6 ゲームの既知度
+        // Q4 ゲームの既知度
         const familiarity = document.querySelector('input[name="familiarity"]:checked')?.value || '';
         if (!familiarity) missingFields.push('familiarity');
 
